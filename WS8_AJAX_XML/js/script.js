@@ -1,5 +1,5 @@
 // Add your own OpenWeatherMap API key here.
-const apiKey = "1e150c662871e52d3f7f33dcbf164ec2";
+const apiKey = "YOUR_API_KEY";
 const result = document.getElementById("weatherResult");
 
 function createUrl(city) {
