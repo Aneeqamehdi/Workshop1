@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AJAX XML Weather App</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>AJAX Weather Application</h1>
+    <p>OpenWeatherMap data using AJAX and XML</p>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>Exercise 1: OpenWeatherMap API</h2>
+      <p>This application retrieves current weather information in XML format.</p>
+
+      <button id="fetchRawButton">Fetch raw Helsinki data</button>
+      <button id="fetchParsedButton">Fetch and parse Helsinki data</button>
+
+      <hr>
+
+      <label for="citySelect">Select a city from the list:</label>
+      <select id="citySelect">
+        <option value="">Choose a city</option>
+        <option value="Helsinki">Helsinki</option>
+        <option value="Stockholm">Stockholm</option>
+        <option value="Rome">Rome</option>
+        <option value="New York">New York</option>
+      </select>
+
+      <div class="search-box">
+        <label for="cityInput">Or enter a search term:</label>
+        <input type="text" id="cityInput" placeholder="For example, Kerava">
+        <button id="searchButton">Search</button>
+      </div>
+
+      <div id="weatherResult" class="result">Weather information will appear here.</div>
+    </section>
+  </main>
+
+  <footer>AJAX and XML Weather Workshop</footer>
+  <script src="js/script.js"></script>
+</body>
+</html>

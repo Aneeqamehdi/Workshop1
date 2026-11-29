@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JSON and AJAX Workshop</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>JSON and AJAX Workshop</h1>
+        <p>A simple JavaScript project using JSON, AJAX and web APIs</p>
+    </header>
+
+    <main>
+        <section class="card">
+            <h2>Exercise 1: JSON Basics</h2>
+            <p>Display employee information stored in JSON format.</p>
+            <div class="buttons">
+                <button id="showNamesButton">Show first and last names only</button>
+                <button id="showDetailsButton">Show all details</button>
+            </div>
+            <div id="employeeData" class="result">JSON data will appear here.</div>
+        </section>
+
+        <section class="card">
+            <h2>Exercise 2: Movie Data with AJAX</h2>
+            <p>Load Pakistani, Hindi and other movie data from the OMDb API.</p>
+            <div class="buttons">
+                <button id="rawMovieButton">Load raw data</button>
+                <button id="parsedMovieButton">Load and parse data</button>
+            </div>
+            <div id="rawdata" class="result">Movie data will appear here.</div>
+        </section>
+
+        <section class="card">
+            <h2>Exercise 3: Weather Application</h2>
+            <p>Select a city or enter a city name to load current weather data.</p>
+
+            <label for="citySelect">Select a city:</label>
+            <select id="citySelect">
+                <option value="">Choose a city</option>
+                <option value="Helsinki">Helsinki</option>
+                <option value="Stockholm">Stockholm</option>
+                <option value="Rome">Rome</option>
+                <option value="New York">New York</option>
+            </select>
+
+            <div class="search-area">
+                <label for="cityInput">Or enter a search term:</label>
+                <input type="text" id="cityInput" placeholder="For example, Kerava">
+                <button id="searchWeatherButton">Search</button>
+            </div>
+
+            <div id="weatherData" class="result">Weather information will appear here.</div>
+        </section>
+    </main>
+
+    <footer>
+        <p>JSON and AJAX Workshop Project</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
