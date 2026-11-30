@@ -1,9 +1,11 @@
-Nordic Weather App
+**Nordic Weather App**
+
 Nordic Weather App is a simple AJAX web application created using HTML, CSS and native JavaScript.
 
 The application uses the Weatherstack API to retrieve live current weather information. Users can select a Nordic city from the predefined list or search for another city manually.
 
-Features
+**Features**
+
 Live current-weather request with fetch()
 Nordic city dropdown and quick-city buttons
 Custom city search
@@ -15,16 +17,20 @@ Weatherstack Current Weather API via https://api.apilayer.net/weatherstack/curre
 
 url = "https://api.apilayer.net/weatherstack/current" params = { "access_key": "d2da9fecaeb9f87bad06b159d596538d", "query": "New York" }
 
-Run
+**Run**
+
 Open the folder in VS Code and use Live Server on index.html.
 
-Security note
+**Security note**
+
 The provided API key is included in app.js only to match this coursework request. The Weatherstack documentation advises that access keys should not be exposed publicly. Before publishing the GitHub repository, rotate this key and use a server-side/Netlify function or other secure backend for production use.
 
-Publish
+**Publish**
+
 Push the project to GitHub and deploy the static site to Netlify.
 
-Live Application
+**Live Application**
+
 Netlify:
 
 https://project2-ajax.netlify.app/
@@ -36,7 +42,7 @@ https://aneeqamehdi.github.io/Workshop1/project%202%20-%20Ajax%20App/
 GitHub Repository
 https://github.com/Aneeqamehdi/Project2-Ajax
 
-Features
+**Features**
 The application allows the user to:
 
 Select a Nordic city from a dropdown list
@@ -72,7 +78,8 @@ Reykjavik
 How the Application Works
 When the user selects or searches for a city, JavaScript sends an AJAX request to the Weatherstack API.
 
-The basic process is:
+**The basic process is:**
+
 
 User selects or enters a city.
 JavaScript detects the user action using an event listener.
