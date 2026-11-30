@@ -15,7 +15,7 @@ No external JavaScript libraries
 API
 Weatherstack Current Weather API via https://api.apilayer.net/weatherstack/current.
 
-url = "https://api.apilayer.net/weatherstack/current" params = { "access_key": "d2da9fecaeb9f87bad06b159d596538d", "query": "New York" }
+## url = "https://api.apilayer.net/weatherstack/current" params = { "access_key": "d2da9fecaeb9f87bad06b159d596538d", "query": "New York" }
 
 ### **Run**
 
