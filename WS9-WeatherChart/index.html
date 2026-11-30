@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Five-Day Weather Chart</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>Five-Day Weather Forecast</h1>
+    <p>Weather data with Axios and Chart.js</p>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <div class="form-group">
+        <label for="kaupunki">City</label>
+        <input id="kaupunki" type="text" placeholder="For example, Helsinki">
+      </div>
+
+      <div class="form-group">
+        <label for="apiKey">API key</label>
+        <input id="apiKey" type="password" placeholder="Enter your OpenWeatherMap API key">
+      </div>
+
+      <button id="haeSaaPainike">Search weather</button>
+      <p id="saaYllatys" class="loading" hidden>Loading forecast...</p>
+      <p id="message" aria-live="polite"></p>
+    </section>
+
+    <section class="card chart-card">
+      <div class="chart-heading">
+        <div>
+          <h2 id="cityName">Search for a city</h2>
+          <p id="forecastSummary"></p>
+        </div>
+        <div class="form-group small">
+          <label for="chartType">Chart type</label>
+          <select id="chartType">
+            <option value="line">Line</option>
+            <option value="bar">Bar</option>
+          </select>
+        </div>
+      </div>
+      <div class="canvas-wrapper">
+        <canvas id="tempChart"></canvas>
+      </div>
+    </section>
+  </main>
+
+  <footer>Web Development 1 · Workshop 9</footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
