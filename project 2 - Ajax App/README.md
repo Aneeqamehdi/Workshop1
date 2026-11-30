@@ -12,6 +12,12 @@ A simple bachelor-level AJAX project using HTML, CSS and native JavaScript.
 ## API
 Weatherstack Current Weather API via `https://api.apilayer.net/weatherstack/current`.
 
+url = "https://api.apilayer.net/weatherstack/current"
+params = {
+    "access_key": "d2da9fecaeb9f87bad06b159d596538d",
+    "query": "New York"
+}
+
 ## Run
 Open the folder in VS Code and use Live Server on `index.html`.
 
