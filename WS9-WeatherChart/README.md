@@ -1,5 +1,3 @@
-# Workshop 9: JavaScript Libraries
-
 A simple five-day weather chart built with Axios, Chart.js and the OpenWeatherMap APIs.
 
 ## Files
@@ -30,4 +28,4 @@ I used Axios to retrieve city coordinates and the five-day forecast from OpenWea
 
 ## Security note
 Enter API KEY in the password field when testing. It is not added to Script.js as hardcoded.
-Api key: 1e150c662871e52d3f7f33dcbf164ec2
+¤¤Api key: 1e150c662871e52d3f7f33dcbf164ec2
