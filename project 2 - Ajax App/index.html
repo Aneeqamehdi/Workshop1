@@ -1,0 +1,7 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Nordic Weather App</title><link rel="stylesheet" href="css/style.css"></head>
+<body><header><h1>Nordic Weather App</h1><p>Check current weather in Nordic cities or search for another city.</p></header>
+<main><section class="search-box"><div><label for="citySelect">Nordic cities</label><select id="citySelect"><option value="">Choose a city...</option></select></div><div><label for="citySearch">Search city</label><input id="citySearch" type="text" placeholder="Example: Kerava"><button id="searchButton" type="button">Search</button></div></section>
+<p id="status" class="status">Choose a Nordic city or search for any city.</p><section id="weatherResult" class="weather-result"></section>
+<section><h2>Popular Nordic cities</h2><div id="cityGrid" class="city-grid"></div></section></main>
+<footer>Current weather provided by Weatherstack API</footer><script src="js/app.js"></script></body></html>
