@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nordic Weather</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>Nordic Weather</h1>
+    <p>Five-day weather forecast</p>
+  </header>
+
+  <main>
+    <section class="search-card">
+      <h2>Search forecast</h2>
+
+      <div class="quick-cities">
+        <button class="city-button" data-city="Helsinki">Helsinki</button>
+        <button class="city-button" data-city="Stockholm">Stockholm</button>
+        <button class="city-button" data-city="Oslo">Oslo</button>
+        <button class="city-button" data-city="Copenhagen">Copenhagen</button>
+      </div>
+
+      <label for="cityInput">City</label>
+      <input id="cityInput" type="text" placeholder="For example, Tampere">
+
+      <label for="apiKey">OpenWeatherMap API key</label>
+      <input id="apiKey" type="password" placeholder="Take API Key from Readme file">
+
+      <button id="searchButton">Search</button>
+      <p id="loadingMessage" hidden>Loading forecast...</p>
+      <p id="message" aria-live="polite"></p>
+    </section>
+
+    <section id="forecastSection" class="forecast-card" hidden>
+      <div class="forecast-header">
+        <div>
+          <h2 id="cityName"></h2>
+          <p id="temperatureSummary"></p>
+        </div>
+
+        <div class="chart-choice">
+          <label for="chartType">Chart type</label>
+          <select id="chartType">
+            <option value="line">Line</option>
+            <option value="bar">Bar</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="stats">
+        <div class="stat-box">
+          <span>Lowest</span>
+          <strong id="lowestTemperature"></strong>
+        </div>
+        <div class="stat-box">
+          <span>Highest</span>
+          <strong id="highestTemperature"></strong>
+        </div>
+        <div class="stat-box">
+          <span>Average</span>
+          <strong id="averageTemperature"></strong>
+        </div>
+      </div>
+
+      <div class="chart-container">
+        <canvas id="weatherChart"></canvas>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Web Development 1 · Project 3</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
